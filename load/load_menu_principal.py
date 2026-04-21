@@ -18,7 +18,7 @@ class MenuPrincipal(QMainWindow):
 
     def abrir_psp2(self): 
         self.ventana = VentanaPSP2()
-        self.ventana.exec_()
+        self.ventana.show()
 
     def salir(self):
         self.close()

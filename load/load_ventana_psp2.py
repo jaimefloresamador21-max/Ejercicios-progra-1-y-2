@@ -1,11 +1,11 @@
 from PyQt5 import uic
-from PyQt5.QtWidgets import QDialog, QMessageBox
+from PyQt5.QtWidgets import QMainWindow, QMessageBox
 from psp.ejercicio2.psp2 import Simpson
 import matplotlib.pyplot as plt
 import numpy as np
 
 
-class VentanaPSP2(QDialog):
+class VentanaPSP2(QMainWindow):
     def __init__(self):
         super().__init__()
         uic.loadUi("gui/ventana_psp_2.ui", self)
